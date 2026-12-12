@@ -5,6 +5,7 @@ description: Estensione per Owlbear Rodeo che registra il percorso di un persona
 highlight: Il movimento uguale per tutto il tavolo
 stack:
   - JavaScript
+  - API
   - Vite
 languages: [JavaScript]
 types: [tool, game, automation]
