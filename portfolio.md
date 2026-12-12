@@ -8,7 +8,7 @@ stack:
   - API
   - Vite
 languages: [JavaScript]
-types: [tool, game]
+types: [tool, game, automation]
 priority: 5
 status: finished
 start_date: 2024-11
