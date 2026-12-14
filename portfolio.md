@@ -1,19 +1,20 @@
 ---
 name: Path Recorder per Owlbear Rodeo
-tagline: Registra un percorso e il personaggio lo segue
-description: Estensione per Owlbear Rodeo che registra il percorso di un personaggio sulla mappa e glielo fa ripetere, con la stessa durata e lo stesso movimento su tutti i computer del tavolo.
-highlight: Il movimento uguale per tutto il tavolo
+tagline: Registra un percorso, e il personaggio lo ripete
+description: Estensione per Owlbear Rodeo che salva il percorso di un personaggio con posizione, rotazione e tempo, e lo riproduce uguale su tutti i computer del tavolo. Animazione locale e sincronizzazione via broadcast.
+highlight: SDK 3.x · animazione sincronizzata · Vite
 stack:
-  - JavaScript
-  - API
-  - Vite
-languages: [JavaScript]
+  linguaggi: [JavaScript]
+  frontend: [Vite]
+  backend: [API]
 types: [tool, game, automation]
 priority: 5
 status: finished
 start_date: 2024-11
 end_date: 2024-12
 ---
+
+Un'estensione per Owlbear Rodeo che registra il percorso di un personaggio e lo fa ripetere uguale a tutto il tavolo.
 
 ## Contesto
 
